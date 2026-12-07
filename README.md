@@ -5,10 +5,10 @@ Each laboratory work is located in dedicated folder along with related materials
 
 ## 👥 Team Members
 
-| Name              | Lab 1                 | Lab 2                 | Lab 3                 |
-|-------------------|-----------------------|-----------------------|-----------------------|
-| Maria Cherkasova  | Core-A, Extension 2   | Core-B                | Core-B, Extension 3   |
-| Andrii Polishko   | Core-B                | Core-A, Extension 2   | Core-A                |
+| Name              | Lab 1                 | Lab 2                 | Lab 3                 | Lab 4                 |
+|-------------------|-----------------------|-----------------------|-----------------------|-----------------------|
+| Maria Cherkasova  | Core-A, Extension 2   | Core-B                | Core-B, Extension 3   | Core-A                |
+| Andrii Polishko   | Core-B                | Core-A, Extension 2   | Core-A                | Core-B, Extension 2   |
 
 ## Lab 1
 
